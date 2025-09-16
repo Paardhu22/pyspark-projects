@@ -23,6 +23,9 @@ download the csv file and upload it and if any variation are to be made
 it would the path address on the notebook at max.
 
 
+
+
+
 # Performing various types of EDA Methods in pyspark 
 
 
@@ -34,4 +37,19 @@ link to the notebook : https://colab.research.google.com/drive/1sbUIZ17IIxLOjyyh
 
 
 
+
+
+
+
+
+# performing data preprocessing and EDA in pyspark:
+
+    1. Initial Setup: It starts by importing necessary PySpark modules and creating a SparkSession.
+    2. Data and Schema Definition: It defines a list of employee data and a schema to structure this data.
+    3. DataFrame Creation: It creates a Spark DataFrame from the data and the defined schema.
+    4. Handling Missing Values: It calculates the mean age and salary and then fills the missing values in the 'age' and 'salary' columns with these calculated means.
+    5. Feature Engineering: It uses StringIndexer and OneHotEncoder to convert the categorical 'gender' column into a numerical representation suitable for machine learning models.
+    6. Data Visualization: Finally, it generates histograms to visualize the distribution of 'age' and 'salary' using Matplotlib.
+
+The link to the notebook: https://colab.research.google.com/drive/11uqlOaqe9nszfc3Oef-xKvode9cbAfaK?usp=sharing
 
