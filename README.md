@@ -21,3 +21,17 @@ since the notebook will be opened on different machine
 the csv file on author's pc will not be opened on other users so 
 download the csv file and upload it and if any variation are to be made 
 it would the path address on the notebook at max.
+
+
+# Performing various types of EDA Methods in pyspark 
+
+
+this notebook contains various methods of how to eda and with different graphical representation for better understanding 
+
+These initial cells are setting up the environment and preparing a small dataset to demonstrate some basic Spark DataFrame operations. The subsequent cells that are not currently visible likely perform various transformations and actions on this data.
+
+link to the notebook : https://colab.research.google.com/drive/1sbUIZ17IIxLOjyyhez7plSNKYEodl7ed?usp=sharing
+
+
+
+
